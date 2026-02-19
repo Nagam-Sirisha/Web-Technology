@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+<body>
+    <div onclick="console.log('div')">
+        <p onclick="console.log('p')">
+            Click here!!
+        </p>
+    </div>
+    <script>
+        function sayHi(){
+            return (()=>0)();
+        }
+        console.log(typeof sayHi()) //number
+    </script>
+    <!-- <script src="./FunctionHositing.js"></script> -->
+    <!-- <script src="./variableHoisting.js"></script> -->
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    
+    <h1>Registration Form</h1>
+    <form>
+    <input type="text" placeholder="username" >
+    <br>
+    <input type="password" placeholder="password" >
+    <br>
+    <input type="email" placeholder="Email" >
+    <br>
+    <button onclick="Register()">Register</button>
+
+    <p>Exisiting user <a href="./Login.html">Login</a></p>
+    </form>
+
+    <script>
+        var Register=()=>{
+            //console.log("Button is clicked");
+            let inputTags = document.getElementsByTagName("input");
+            //console.log(inputTags);
+            let userName = inputTags[0].value;
+            let userPassword = inputTags[1].value;
+            let userEmail = inputTags[2].value;
+            console.log(userName,userPassword,userEmail);
+
+            localStorage.setItem("username",userName);
+            localStorage.setItem("password",userPassword);
+            localStorage.setItem("email",userEmail);
+            open("./Login.html");
+        }
+    </script>
+</body>
+</html>

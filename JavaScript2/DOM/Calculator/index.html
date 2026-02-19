@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <input type="text" readonly>
+        <table cellpadding="10" cellspacing="0" border >
+            <tr>
+                <td onclick="emptyField()" >CE</td>
+                <td onclick="getValue(event)" border >*</td>
+                <th onclick="getValue(event)" border>/</th>
+                <td onclick="deleted()">X</td>
+                
+            </tr>
+            <tr>
+                <td onclick="getValue(event)" border>7</td>
+                <td onclick="getValue(event)" border>8</td>
+                <td onclick="getValue(event)" border>9</td>
+                <td onclick="getValue(event)" border>-</td>
+            </tr>
+            <tr>
+                <td onclick="getValue(event)" border >4</td>
+                <td onclick="getValue(event)" border >5</td>
+                <td onclick="getValue(event)" border >6</td>
+                <td onclick="getValue(event)" border >+</td>
+            </tr>
+            <tr>
+                <td onclick="getValue(event)" border >1</td>
+                <td onclick="getValue(event)" border >2</td>
+                <td onclick="getValue(event)" border >3</td>
+                <td onclick="result()" border rowspan="2">=</td>
+            </tr>
+            <tr>
+                <td onclick="getValue(event)" border >0</td>
+                <td onclick="getValue(event)" border >.</td>
+                <td onclick="getValue(event)" border >%</td>
+                <!-- <th style="border: 2px solid black;"></th> -->
+            </tr>
+            
+        </table>
+
+    <script src="./cal.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    
+    <h1>Login Form</h1>
+    <span id="msg"></span>
+    <form action="">
+    <input type="text" placeholder="username" id="username">
+    <br>
+    <input type="password" placeholder="password" id="password">
+    <br>
+    <button onclick="login()">Login</button>
+        </form>
+    <p>Don't have an account? <a href="./Reg.html">Register</a></p>
+
+    <script>
+        let login=()=>{
+            //console.log("clicked");
+            var loginUsername=document.getElementById("username").value;
+            var loginPassword = document.getElementById("password").value;
+            console.log(loginUsername,loginPassword);
+            var message = document.getElementById("msg");
+            var regUsername = localStorage.getItem("username");
+            var regPassword = localStorage.getItem("password");
+
+            if(regUsername==loginUsername && regPassword==loginPassword)
+            {
+                open("./homePage.html");
+            }
+            else
+            {
+               message.textContent="Inavlid creditals"
+               message.style.color="Red";
+            }   
+        }
+    </script>
+</body>
+</html>
