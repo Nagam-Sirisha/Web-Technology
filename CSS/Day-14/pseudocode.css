@@ -1,0 +1,24 @@
+/* input:read-only{
+    background-color: aqua;
+}
+input:disabled{
+    background-color: aquamarine;
+}
+input:read-write{
+    background-color: cadetblue;
+} */
+input:valid {
+    background-color: black;
+}
+
+input:invalid {
+    background-color: darkcyan;
+}
+
+input:in-range {
+    background-color: blue;
+}
+
+input:out-of-range {
+    background-color: darkgreen;
+}

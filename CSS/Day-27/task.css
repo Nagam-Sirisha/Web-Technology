@@ -1,0 +1,25 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+}
+video,
+img {
+    width: 80%;
+    max-width: 500px;
+    display: none;
+    /* hide by default */
+}
+@media screen and (orientation: landscape) {
+    video{
+        display: block;
+    }
+    
+}
+@media screen and (orientation: portrait) {
+    img{
+        width: 50%;
+        height: 50%;
+        display: block;
+    }
+}

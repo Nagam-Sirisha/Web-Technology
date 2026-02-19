@@ -1,0 +1,41 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+h1{
+    text-align: center;
+    padding-top: 5%;
+    letter-spacing: 10px;
+    font-size: 60px;
+    animation-name: textAnimation;
+    animation-duration: 3s;
+    color: red;
+}
+#heading1{
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+    animation-direction: alternate;
+}
+#heading2{
+    animation-delay: 1.5s;
+    animation-fill-mode: backwards;
+    animation-iteration-count: 3;
+}
+#heading3{
+    animation-delay: 2s;
+    animation-fill-mode: both;
+    animation-iteration-count: 5s;
+}
+
+@keyframes textAnimation {
+    from{
+        transform: translate(-300px);
+        color: aqua;
+    }
+    to{
+        transform: translate(0px);
+        color: darkmagenta;
+    }
+    
+}

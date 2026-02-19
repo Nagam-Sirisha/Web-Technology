@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+/* Start https://www.cursors-4u.com */
+/* * {
+    cursor: url(https://ani.cursors-4u.net/games/gam-16/gam1571.ani), url(https://ani.cursors-4u.net/games/gam-16/gam1571.png), auto !important;
+} */
+
+/* End https://www.cursors-4u.com */
+
+/* Start https://www.cursors-4u.com */
+* {
+    cursor: url(https://ani.cursors-4u.net/movie/mov-2/mov138.cur), auto !important;
+}
+
+/* End https://www.cursors-4u.com */
+
+div{
+    width: 229px;
+    height: 229px;
+    background-color: yellow;
+    /* cursor: pointer; */
+    /* cursor: grab; */
+    /* cursor: col-resize; */
+    /* cursor: all-scroll; */
+    /* cursor: help; */
+    /* cursor: progress; */
+    /* cursor: wait; */
+    /* cursor: url(../../assest/images/dragon_optimized-removebg-preview.png), auto; */
+    
+
+}

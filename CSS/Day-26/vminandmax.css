@@ -1,0 +1,19 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#vmin{
+    width: 20vmin;
+    height: 20vmin;
+    background-color: yellow;
+}
+#vmax{
+    width: 20vmax;
+    height: 20vmax;
+    background-color: red;
+}
+#vminmax{
+    width: 20vmin;
+    height: 20vmax;
+    background-color: rebeccapurple;
+}

@@ -1,0 +1,31 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+#container {
+    width: 800px;
+    height: 400px;
+    background-color: aqua;
+    display: flex;
+}
+
+.child {
+    font-size: 30px;
+    width: 150px;
+    height: 150px;
+    background-color: deeppink;
+    border: 2px solid black;
+}
+
+#child1 {
+    order: 2;
+}
+
+#child2 {
+    order: 4;
+}
+
+#child3 {
+    order: 1;
+}

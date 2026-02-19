@@ -1,0 +1,231 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: black;
+}
+
+#name{
+    color: white;
+    font-size: 50px;
+    letter-spacing: 30px;
+    margin-top: 15%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+span{
+    float: left;
+    margin-left: 10%;
+    animation: shadowAnimation 10s infinite linear alternate both;
+}
+
+@keyframes shadowAnimation {
+    0%{
+        text-shadow: 0px 0px 0px transparent;
+    }
+    20%{
+        transform: rotateY(-40deg) skew(-20deg) ;
+        text-shadow: 2px 2px 0px violet,
+        4px 4px 0px violet,
+        6px 6px 0px violet,
+        8px 8px 0px violet,
+
+        10px 10px 0px indigo,
+        12px 12px 0px indigo,
+        14px 14px 0px indigo,
+        16px 16px 0px indigo,
+
+        18px 18px 0px blue,
+        20px 20px 0px blue,
+        22px 22px 0px blue,
+        24px 24px 0px blue,
+
+        26px 26px 0px green,
+        28px 28px 0px green,
+        30px 30px 0px green,
+        32px 32px 0px green,
+
+        34px 34px 0px yellow,
+        36px 36px 0px yellow,
+        38px 38px 0px yellow,
+        40px 40px 0px yellow,
+
+        42px 42px 0px orangered,
+        44px 44px 0px orangered,
+        46px 46px 0px orangered,
+        48px 48px 0px orangered,
+        50px 50px 0px orangered,
+
+        52px 52px 0px red,
+        54px 54px 0px red,
+        56px 56px 0px red,
+        58px 58px 0px red,
+        60px 60px 0px red,
+        62px 62px 0px red;
+    }
+    40%{
+        transform: rotateY(-40deg) skew(-20deg);
+            text-shadow: -2px 2px 0px violet,
+                -4px 4px 0px violet,
+                -6px 6px 0px violet,
+                -8px 8px 0px violet,
+        
+                -10px 10px 0px indigo,
+                -12px 12px 0px indigo,
+                -14px 14px 0px indigo,
+                -16px 16px 0px indigo,
+
+                -18px 18px 0px blue,
+                -20px 20px 0px blue,
+                -22px 22px 0px blue,
+                -24px 24px 0px blue,
+        
+                -26px 26px 0px green,
+                -28px 28px 0px green,
+                -30px 30px 0px green,
+                -32px 32px 0px green,
+        
+                -34px 34px 0px yellow,
+                -36px 36px 0px yellow,
+                -38px 38px 0px yellow,
+                -40px 40px 0px yellow,
+        
+                -42px 42px 0px orangered,
+                -44px 44px 0px orangered,
+                -46px 46px 0px orangered,
+                -48px 48px 0px orangered,
+                -50px 50px 0px orangered,
+        
+                -52px 52px 0px red,
+                -54px 54px 0px red,
+                -56px 56px 0px red,
+                -58px 58px 0px red,
+                -60px 60px 0px red,
+                -62px 62px 0px red;
+        }
+    60%{
+        transform: rotateY(-40deg) skew(-20deg);
+        text-shadow: 2px -2px 0px violet,
+            4px -4px 0px violet,
+            6px -6px 0px violet,
+            8px -8px 0px violet,
+        
+            10px -10px 0px indigo,
+            12px -12px 0px indigo,
+            14px -14px 0px indigo,
+            16px -16px 0px indigo,
+        
+            18px -18px 0px blue,
+            20px -20px 0px blue,
+            22px -22px 0px blue,
+            24px -24px 0px blue,
+        
+            26px -26px 0px green,
+            28px -28px 0px green,
+            30px -30px 0px green,
+            32px -32px 0px green,
+        
+            34px -34px 0px yellow,
+            36px -36px 0px yellow,
+            38px -38px 0px yellow,
+            40px -40px 0px yellow,
+        
+            42px -42px 0px orangered,
+            44px -44px 0px orangered,
+            46px -46px 0px orangered,
+            48px -48px 0px orangered,
+            50px -50px 0px orangered,
+        
+            52px -52px 0px red,
+            54px -54px 0px red,
+            56px -56px 0px red,
+            58px -58px 0px red,
+            60px -60px 0px red,
+            62px -62px 0px red;
+    }
+    80%{
+        transform: rotateY(40deg) skew(20deg);
+        text-shadow:2px -2px 0px violet,
+            4px -4px 0px violet,
+            6px -6px 0px violet,
+            8px -8px 0px violet,
+        
+            10px -10px 0px indigo,
+            12px -12px 0px indigo,
+            14px -14px 0px indigo,
+            16px -16px 0px indigo,
+        
+            18px -18px 0px blue,
+            20px -20px 0px blue,
+            22px -22px 0px blue,
+            24px -24px 0px blue,
+        
+            26px -26px 0px green,
+            28px -28px 0px green,
+            30px -30px 0px green,
+            32px -32px 0px green,
+        
+            34px -34px 0px yellow,
+            36px -36px 0px yellow,
+            38px -38px 0px yellow,
+            40px -40px 0px yellow,
+        
+            42px -42px 0px orangered,
+            44px -44px 0px orangered,
+            46px -46px 0px orangered,
+            48px -48px 0px orangered,
+            50px -50px 0px orangered,
+        
+            52px -52px 0px red,
+            54px -54px 0px red,
+            56px -56px 0px red,
+            58px -58px 0px red,
+            60px -60px 0px red,
+            62px -62px 0px red;
+
+    }
+
+    100%{
+        transform: scale(1.5);
+        text-shadow: 0px 0px 2px violet,
+            0px 0px 4px violet,
+            0px 0px 6px violet,
+            0px 0px 8px violet,
+        
+            0px 0px 10px indigo,
+            0px 0px 12px indigo,
+            0px 0px 14px indigo,
+            0px 0px 16px indigo,
+        
+            0px 0px 18px blue,
+            0px 0px 20px blue,
+            0px 0px 22px blue,
+            0px 0px 24px blue,
+        
+            0px 0px 26px green,
+            0px 0px 28px green,
+            0px 0px 30px green,
+            0px 0px 32px green,
+        
+            0px 0px 34px yellow,
+            0px 0px 36px yellow,
+            0px 0px 38px yellow,
+            0px 0px 40px yellow,
+        
+            0px 0px 42px orangered,
+            0px 0px 44px orangered,
+            0px 0px 46px orangered,
+            0px 0px 48px orangered,
+            0px 0px 50px orangered,
+        
+            0px 0px 52px red,
+            0px 0px 54px red,
+            0px 0px 56px red,
+            0px 0px 58px red,
+            0px 0px 60px red,
+            0px 0px 62px red;
+
+    }
+}

@@ -1,0 +1,40 @@
+/* /* h1{
+
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 50px;
+    text-decoration: underline;
+    text-decoration: overline;
+    text-decoration: line-through;
+    text-decoration: underline red wavy;
+    text-transform: uppercase;
+}
+p{
+    text-align: justify;
+    font-size: 20px;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+    line-height: 40px;
+    text-indent: 500px;
+    text-transform: capitalize;
+} */
+/*
+h1{
+    font-style: italic;
+    font-style: oblique;
+    font-weight: lighter;
+}
+p{
+    font-weight: bolder;
+} 
+*/
+/* @font-face{
+    font-family: naveenFont;
+    src: url(../../ASSET/fonts/Folies\ Bergere\ Bold.ttf); 
+}
+p{
+    font-family: naveenFont;
+} */
+h1 {
+    font-family: "Dancing Script", cursive;
+}

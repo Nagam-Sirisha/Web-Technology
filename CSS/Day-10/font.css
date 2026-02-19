@@ -1,0 +1,16 @@
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 120px;
+    text-align: center;
+    /* background-image: linear-gradient(lawngreen,darkgreen); */
+    background-image: url(../../ASSET/IMAGE/cat_and_dog.webp);
+    background-size: 10%;
+    color: transparent;
+    -webkit-background-clip: text;
+    font-weight: bold;
+    -webkit-text-stroke: 3px;
+}
+
+p {
+    font-family: "Dancing Script", cursive;
+}

@@ -1,0 +1,33 @@
+input{
+-webkit-appearance: none;
+    width: 900px;
+    height: 15px;
+    background: linear-gradient(rgb(54, 184, 221) 0%, 45%, white 45% 50%, rgb(214, 118, 166) 50% 100%);
+    border-radius: 10px;
+    outline: none;
+    margin: 20px;
+}
+
+
+input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background: transparent;
+    border: none;
+    width: 72px;
+    height: 72px;
+    margin-top: -9px;
+    background-image: url(../../assest/images/emoji.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: top;
+    cursor: pointer;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+

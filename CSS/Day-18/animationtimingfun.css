@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+img{
+    width: 150px;
+    animation-name: vehAnimations;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#bike{
+animation-timing-function: ease;
+}
+#car{
+animation-timing-function: ease-in;
+}
+#train{
+animation-timing-function:ease-in-out ;
+}
+#ship{
+animation-timing-function: ease-out;
+}
+#bus{
+    animation-timing-function: linear;
+}
+
+@keyframes vehAnimations {
+    from
+    {
+        transform: translate(0px,0px);
+    }
+    to
+    {
+        transform: translate(1400px,0px);
+    }
+}

@@ -1,0 +1,67 @@
+#grandparents{
+    background-color: aqua;
+    width: 100%;
+    height: 500px;
+    text-align: center;
+}
+
+#father,#babai{
+    width: 50%;
+    height: 100%;
+    background-color: brown;
+    float: left;
+
+}
+#you,#sibling{
+    width: 50%;
+    height: 100%;
+    float: left;
+    background-color: pink;
+}
+
+#sibling{
+    background-color: darkmagenta;
+}
+
+
+#babai{
+    background-color: chocolate;
+}
+
+#cousin1,#cousin2,#cousin3{
+    width: 33%;
+    height: 100%;
+    background-color: darkblue;
+    float: left;
+}
+#cousin2{
+    background-color: blue;
+}
+#cousin3{
+    background-color: lightblue;
+}
+
+
+/* child selector  */
+/* 
+#babai>#cousin2{
+    background-color: lawngreen;
+} */
+
+
+/* Decendent select( ) */
+/* 
+#father #you{
+    background-color: lawngreen;
+} */
+
+/* Adjacent sibling selector  */
+/* 
+#cousin1+#cousin2{
+    background-color: lawngreen;
+} */
+/* 
+#cousin2~#cousin3{
+    background-color: lawngreen;
+} */
+

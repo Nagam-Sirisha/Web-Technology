@@ -1,0 +1,1 @@
+document.getElementById("heading").innerHTML="This is 1st js cls"

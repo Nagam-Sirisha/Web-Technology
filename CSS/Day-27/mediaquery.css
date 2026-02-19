@@ -1,0 +1,87 @@
+ *{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+/*
+@media screen and (max-width:340px) {
+    body{
+        width: 100px;
+        height: 100vh;
+        background-image: url(../../assest/images/doremon.jpg);
+        background-size: 100% 100%;
+    }
+    div{
+        width: 80px;
+        height: 80px;
+        background-color: yellow;
+
+    }
+}
+
+@media screen and (min-width:340px) {
+    body {
+        width: 100px;
+        height: 100vh;
+        background-image: url(../../assest/images/wednesday.jpg);
+        background-size: 100% 100%;
+    }
+
+    div {
+        width: 80px;
+        height: 80px;
+        background-color: black;
+
+    }
+}
+
+@media screen and (min-width:760px) {
+    body {
+            width: 100px;
+            height: 100vh;
+            background-image: url(../../assest/images/gameOfThrones.jpg);
+            background-size: 100% 100%;
+        }
+    
+        div {
+            width: 40px;
+            height: 40px;
+            background-color: rebeccapurple;
+        }
+}
+
+@media screen and (min-width:1080px) {
+    body {
+        width: 100px;
+        height: 100vh;
+        background-image: url(../../assest/images/harryPotter.avif);
+        background-size: 100% 100%;
+    }
+
+    div {
+        width: 180px;
+        height: 180px;
+        background-color: red;
+
+    }
+} */
+
+
+@media screen and (orientation: landscape) {
+    body{
+        width: 100%;
+        height: 100vh;
+        background-image: url(../../assest/images/landscape.jpeg);
+        background-size: 100% 100%;
+    }
+}
+
+@media screen and (orientation: portrait) {
+    body {
+        width: 100%;
+        height: 100vh;
+        background-image: url(../../assest/images/portrait.jpeg);
+        background-size: 100% 100%;
+    }
+}

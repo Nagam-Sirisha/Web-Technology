@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+h2 {
+    color: white;
+    margin-top: 2%;
+    margin-left: 3%;
+    font-size: 55px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+div {
+    margin-top: 3%;
+}
+.movie-row {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 20px;
+    scroll-behavior: smooth;
+
+}
+
+.movie-row::-webkit-scrollbar {
+    display: none;
+}
+
+.movie-row>div:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    z-index: 20;
+}
+
+.movie-row>div {
+    height: 300px;
+    width: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    position: relative;
+    flex-shrink: 0;
+}
+#movie1,
+#movie2,
+#movie3,
+#movie4,
+#movie5,
+#movie6,
+#movie7,
+#movie8,
+#movie9,
+#movie10 {
+    height: 300px;
+    width: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    float: left;
+    margin-left: 50px;
+    position: relative;
+    background-image: 100% 100%;
+    
+}
+
+
+#movie1 {
+    background-image: url(../../assest/images/wednesday.jpg);
+}
+
+#movie2 {
+    background-image: url(../../assest/images/harryPotter.avif);
+}
+
+#movie3 {
+    background-image: url(../../assest/images/gameOfThrones.jpg);
+}
+
+#movie4 {
+    background-image: url(../../assest/images/strangerThings.jpeg);
+}
+
+#movie5 {
+    background-image: url(../../assest/images/rrr.webp);
+}
+
+#movie6 {
+    background-image: url(../../assest/images/squid_game.jpg);
+}
+
+#movie7 {
+    background-image: url(../../assest/images/summerITurenedPretty.jpg);
+}
+
+#movie8 {
+    background-image: url(../../assest/images/doremon.jpg);
+}
+
+#movie9 {
+    background-image: url(../../assest/images/kushi.jpg);
+}
+
+#movie10 {
+    background-image: url(../../assest/images/OG.jpg);
+}
+
+.number {
+    position: absolute;
+    bottom: 10px;
+    left: -20px;
+    font-size: 80px;
+    font-weight: bold;
+    color: black;
+    -webkit-text-stroke: 1px white;
+    line-height: 1;
+    z-index: 10;
+}

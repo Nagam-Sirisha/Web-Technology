@@ -1,0 +1,76 @@
+/* a:link{
+    color: rgb(9, 216, 88);
+    text-decoration: none;
+    background-color: blueviolet;
+}
+a:visited{
+    color: teal;
+    text-decoration: none;
+    background-color: aquamarine;
+}
+a:hover{
+    color: rgb(9,221,99);
+    background-color: darkgreen;
+}
+a:active{
+    color: rgb(18, 158, 201);
+    background-color: burlywood;
+} */
+
+/* div{
+    width: 300px;
+    height: 300px;
+    background-color: purple;
+    background-image: url(../../ASSET/IMAGE/prabhas.jpeg);
+    background-size:  100% 100% ;
+}
+div:hover{
+    width: 250px;
+    height: 250px;
+    background-image: url(../../ASSET/IMAGE/prabhas.jpeg);
+    font-size: bold;
+    background-size: 100%;
+} */
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+#container {
+    width: 150px;
+    height: 200px;
+    background-color: darkolivegreen;
+    background-image: url(../../ASSET/IMAGE/prabhas.jpeg);
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+#container:hover {
+    background-size: 100% 80%;
+}
+
+h1 {
+    text-align: center;
+    color: transparent;
+    font-family: cursive;
+    padding-top: 100%;
+    font-size: small;
+}
+
+h2 {
+    text-align: center;
+    color: transparent;
+    letter-spacing: 1vw;
+    text-transform: uppercase;
+}
+
+#container:hover>h1 {
+    color: aqua;
+    text-shadow: 1px 2px 2px black;
+}
+
+#container:hover h2 {
+    color: bisque;
+    text-shadow: 1px 2px 2px black;
+    font-size: x-small;
+}

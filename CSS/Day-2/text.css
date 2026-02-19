@@ -1,0 +1,41 @@
+h1{
+    float: left;
+}
+
+div {
+    width: 200px;
+    height: 100px;
+}
+.red{
+
+    color: red;
+}
+
+.green{
+    color: green;
+}
+
+.orange{
+    color: orange;
+}
+#pink{
+    color: rgb(208, 20, 51);
+}
+.yellow{
+    color: yellow;
+}
+
+.blue{
+    color: lightblue;
+}
+
+.lightgreen{
+    color: greenyellow;
+}
+.purple{
+    color: purple;
+}
+
+.royalblue{
+    color: blue;
+}

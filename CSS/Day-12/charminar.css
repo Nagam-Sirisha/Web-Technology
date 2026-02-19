@@ -1,0 +1,47 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+fieldset {
+    width: 500px;
+    height: 500px;
+    background-image: url(../../ASSET/IMAGE/charminar.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1 {
+    text-align: right;
+    color: transparent;
+    padding-left: 5%;
+    padding-top: 15%;
+}
+
+h5 {
+    width: 50%;
+    text-align: right center;
+    color: transparent;
+    float: right;
+    padding-top: 15%;
+    padding-left: 5%;
+}
+
+fieldset:hover {
+    width: 400px;
+    height: 400px;
+    background-image: url(../../ASSET/IMAGE/charminar.jpg);
+    background-size: 50% 50%;
+    background-position: left center;
+}
+
+fieldset:hover>h1 {
+    color: aliceblue;
+    text-shadow: 1px 2px 2px black;
+}
+
+fieldset:hover h5 {
+    color: aquamarine;
+    text-shadow: 1px 2px 2px black;
+}

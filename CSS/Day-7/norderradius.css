@@ -1,0 +1,19 @@
+body {
+    background-color: black;
+}
+
+#container {
+    width: 200px;
+    height: 200px;
+    background-color: rgba(247, 4, 4, 0.947);
+    border-radius: 0% 100% 0% 100% / 0% 100% 0% 100%;
+    float: right;
+}
+
+#container1 {
+    width: 180px;
+    height: 180px;
+    border-radius: 100% 0% 100% 0% / 100% 2% 98% 0%;
+    background-color: black;
+    float: right;
+}

@@ -1,0 +1,40 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#container{
+    width: 600px;
+    height: 500px;
+    background-color: aqua;
+    display: flex;
+    align-items: baseline;
+}
+#child1{
+    width: 200px;
+    height: 300px;
+    background-color: yellow;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#child2{
+    width: 300px;
+    height: 200px;
+    background-color: red;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#child3{
+    width: 300px;
+    height: 230px;
+    background-color: blue;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}

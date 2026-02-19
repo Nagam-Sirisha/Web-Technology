@@ -1,0 +1,20 @@
+#colorName{
+    color:lavender;
+}
+
+#rgbValue{
+    color: rgb(169, 232, 7);
+}
+
+#rgbwithAlpha{
+    color: rgba(0,0,0,0.71);
+}
+#hexDecimal{
+    /* rrggbb */
+    color: #11ff22;
+}
+
+#hexaDecimalWithAlpha{
+    color: #00b3ff22;
+
+}

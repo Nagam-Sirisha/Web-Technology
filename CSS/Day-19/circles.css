@@ -1,0 +1,73 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#container{
+    margin-top: 15%;
+    margin-left: 30%;
+    transition: t;
+    
+}
+#cir1,#cir2,#cir3{
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    /* background-color: aqua; */
+    float: left;
+    padding-right: 5px;
+    margin-left: 20px;
+    
+}
+#cir1{
+    animation: cir1 1s 2s linear infinite both alternate;
+    /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+}
+@keyframes cir1 {
+    0%{
+        transform: scale(1);
+        background-color: red;
+    }    
+    100% {
+            transform: scale(1.5);
+            -webkit-text-stroke: 2px;
+            background-color: orange;
+        }
+
+}
+
+#cir2 {
+    animation: cir2 2s 3s linear infinite both alternate;
+}
+
+@keyframes cir2 {
+    0% {
+        transform: scale(1);
+        background-color: red;
+    }
+
+    100% {
+        transform: scale(1.5);
+        -webkit-text-stroke: 2px ;
+        background-color: orange;
+    }
+
+}
+
+#cir3 {
+    animation: cir3 3s 3s linear infinite both alternate;
+}
+
+@keyframes cir3 {
+    0% {
+        transform: scale(1);
+        background-color: red;
+    }
+
+    100% {
+        transform: scale(1.5);
+        -webkit-text-stroke: 2px aqua;
+        background-color: orange;
+    }
+
+}
+

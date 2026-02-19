@@ -1,0 +1,78 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: aliceblue;
+}
+div{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    background-image: url(../../assest/images/nature.jpeg);
+    background-size: 100% 100%;
+    position: fixed;
+    bottom: 10px;
+    left:10px;
+    border-radius: 100%;
+    box-shadow: 5px 5px 5px black, inset -5px -5px 5px rgba(179, 179, 236, 0.098);
+
+}
+#mainList{
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+    display: none;
+}
+.li,.sli{
+    list-style: none;
+    font-size: 30px;
+    padding-top: 5%;
+    width: 250px;
+    padding-bottom: 5%;
+    padding-left: 5%;
+    background-color: black;
+    color: white;
+    letter-spacing: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    transition: all 0.5s;
+}
+
+.li:hover,.sli:hover{
+    transform: translate(80px);
+    background-color: aquamarine;
+    color: black;
+    border-radius: 30px 0px 0px 30px;
+    box-shadow: 5px 5px 5px black;
+}
+#sublist{
+    position: absolute;
+    left: 200px;
+    top: 0px;
+    display: none;
+}
+
+.video{
+    width: 300px;
+    border-radius: 0px 10px 10px 10px;
+}
+.videolist{
+    position: absolute;
+    left: 265px;
+    top:0px;
+    display: none;
+}
+.vli{
+    list-style: none;
+}
+
+#container:hover #mainList{
+    display: block;
+}
+#car:hover #sublist{
+    display: block;
+}
+#bmw:hover .videolist{
+    display: block;
+}

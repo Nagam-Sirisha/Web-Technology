@@ -1,0 +1,35 @@
+/* h1{
+    border: 5px solid green;
+     padding-left: 300px; 
+    padding: 0px 5px 60px 40px;
+} */
+
+/* h1{
+    border: 10px solid orange;
+    float: left;
+     margin-top: -80px;
+    margin-bottom: 800px;
+    margin-left: 300px;
+    margin-right: 800px; 
+    margin: 10px 60px 80px 100px;
+} */
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    width: 100%;
+    height: 500px;
+    background-image: url(../../ASSET/IMAGE/mountains.jpeg);
+    background-size: 100% 100%;
+}
+
+h1 {
+    font-size: 100px;
+    text-align: center;
+    letter-spacing: 30px;
+    font-family: cursive;
+    padding-top: 200px
+}

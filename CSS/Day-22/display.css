@@ -1,0 +1,27 @@
+/* h1{
+    background-color: yellow;
+    /* width: 300px;
+    height: 300px; 
+    display: inline; 
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+
+}
+
+span{
+    background-color: rebeccapurple;
+    color: white;
+     width: 300px;
+    height: 300px;
+    display: block; 
+} */
+
+img{
+    width: 200px;
+    height: 300px;
+}
+#image{
+    /* filter: opacity(0); */
+    display: none;
+}

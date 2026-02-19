@@ -1,0 +1,115 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: gold;
+}
+
+#container{
+    /* background-color: yellow; */
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    left: 40%;
+    top: 40%;
+}
+.petals{
+    width: 50%;
+    height: 50%;
+    background-image: linear-gradient(pink,rgb(228, 93, 116));
+    border-radius: 100% 0px;
+    position: absolute;
+    transform: rotate(-45deg);
+    border: 1px solid black;
+}
+#leftTwo{
+    transform: rotate(-65deg) translate(-25px, -40px);
+    animation: leftTwo 5s 2s infinite alternate both;
+}
+@keyframes leftTwo {
+    from{
+        transform: rotate(-45deg);
+
+    }
+    to{
+        transform: rotate(-65deg) translate(-25px, -40px);
+    }
+}
+
+#leftOne{
+    transform: rotate(-85deg) translate(-30px,-80px);
+    animation: leftOne 5s 1s infinite alternate both;
+
+}
+@keyframes leftOne {
+    from{
+        transform: rotate(-45deg);
+    }
+    to{
+        transform: rotate(-85deg) translate(-30px, -80px);
+    }
+}
+
+#center{
+    z-index: 10;
+}
+#rightOne{
+    z-index: 5;
+    transform: rotate(-25deg) translate(40px,25px);
+    animation: rightOne 5s 2s infinite alternate both;
+
+}
+@keyframes rightOne {
+    from{
+        transform: rotate(-45deg);
+    }
+    to{
+        transform: rotate(-25deg) translate(40px, 25px);
+    }
+}
+#rightTwo{
+    transform: rotate(-5deg) translate(90px,30px);
+    animation: rightTwo 5s 1s infinite alternate both;
+}
+@keyframes rightTwo {
+    from{
+        transform: rotate(-45deg);
+    }
+    to{
+        transform: rotate(-5deg) translate(90px, 30px);
+    }
+    
+}
+
+#flowerpot{
+    width: 130px;
+    height: 130px;
+    background-color: green;
+    position: absolute;
+    border:0px 0px 20%;
+    top: 190px;
+    left: 9%;
+    position: absolute;
+    z-index: 15;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+
+}
+img{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 12%;
+    z-index: 0;
+    animation: godPhoto 5s 2s  infinite alternate both;
+
+}
+@keyframes godPhoto {
+    from {
+            transform: translateY(0);
+        }
+    
+        to {
+            transform: translateY(-200px);
+        }
+}
+

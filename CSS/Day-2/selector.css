@@ -1,0 +1,30 @@
+/* *{
+    color: red;
+    background-color: aqua;
+
+} */
+
+/* #heading1{
+    color: brown;
+    background-color: darkmagenta;
+} */
+
+.bg-black{
+    background-color: black;
+}
+
+.colRed{
+    color: red;
+}
+
+.colBlue{
+    color: blue;
+}
+
+.bg-Orange{
+    background-color: orange;
+}
+.dimension{
+    width: 200px;
+    height: 200px;
+}

@@ -1,0 +1,24 @@
+h1{
+    float: left;
+    font-size: 100px;
+}
+
+div{
+    width: 400px;
+    height: 200px;
+}
+
+.royalblue{
+    color: royalblue;
+}
+.red
+{
+    color: red;
+}
+
+#orange{
+    color: orange;
+}
+#green{
+    color: green;
+}
